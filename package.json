@@ -1,0 +1,31 @@
+{
+    "name": "pariksh-yantra-backend",
+    "version": "1.0.0",
+    "description": "Backend evaluation server for Pariksh Yantra",
+    "type": "module",
+    "scripts": {
+        "evaluate": "tsx src/evaluate.ts",
+        "evaluate:exam": "tsx src/evaluate.ts --examId",
+        "server": "tsx src/server.ts",
+        "server:prod": "node --loader tsx src/server.ts",
+        "build": "tsc",
+        "start": "node dist/server.js"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.21.0",
+        "@supabase/supabase-js": "^2.47.0",
+        "dotenv": "^16.4.7",
+        "express": "^4.21.2",
+        "firebase-admin": "^13.0.2",
+        "winston": "^3.17.0"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.0",
+        "@types/node": "^22.10.5",
+        "tsx": "^4.7.0",
+        "typescript": "^5.7.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}

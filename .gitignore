@@ -1,0 +1,21 @@
+# Firebase Service Account Keys
+scripts/*.json
+
+# Configuration reference
+env_details.txt
+
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+# Downloaded files (can be large)
+downloads/
+
+# TypeScript build output
+dist/
+
+# Log files
+logs/
+
